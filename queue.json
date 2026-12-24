@@ -2,6 +2,27 @@
 	"version": 1,
 	"videos": [
 		{
+			"id": "v137",
+			"addedAt": "2026-12-24T20:05:01.585Z",
+			"file": "FourthAndGlory_v137.mp4",
+			"url": "https://github.com/jbeukelman52/fourth-and-glory-shorts/releases/download/shorts-batch-1/FourthAndGlory_v137.mp4",
+			"videoTitle": "FourthAndGlory_v137.mp4",
+			"status": "ready",
+			"durationSec": 26.1,
+			"updatedAt": "2026-12-24T20:05:01.585Z",
+			"script": "What if Slay the Spire was about football?\r\nYou draw a hand, but the cards are football plays.\r\nYou pick your path, build your deck, and there's a boss waiting at the end.\r\nBut it's still football. So it's fourth and eighteen, and I need a miracle.\r\nEverybody goes deep. Sure Hands, for the catch. Speed Boost, to get there.\r\nThis is my game, Fourth & Glory.",
+			"youtube": {
+				"title": "What If Slay the Spire Was About Football? #shorts",
+				"text": "You draw a hand, but the cards are football plays. Pick a path, build your deck, and beat the boss at the end.\n\nWhat card would you want in a football deck? 👇\n\nFourth & Glory is a football deckbuilder I'm building as an indie dev. Subscribe to follow the journey! 🏈\n\n#FourthAndGlory #football #indiegame #cardgame #deckbuilder #gamedev #footballgame #shorts"
+			},
+			"tiktok": {
+				"text": "What If Slay the Spire Was About Football? What card would you want in a football deck? 👇\n\n#FourthAndGlory #football #indiegame #cardgame #deckbuilder #gamedev #nfl"
+			},
+			"instagram": {
+				"text": "You draw a hand, but the cards are football plays. Pick a path, build your deck, and beat the boss at the end.\n\nWhat card would you want in a football deck? 👇\n\nFourth & Glory is a football deckbuilder I'm building as an indie dev. Follow along as I build it! 🛠️\n\n#FourthAndGlory #football #indiegame #cardgame #deckbuilder #gamedev #nfl #indiedev"
+			}
+		},
+		{
 			"id": "v116",
 			"addedAt": "2026-12-11T19:51:43.786Z",
 			"file": "FourthAndGlory_v116.mp4",
@@ -1643,27 +1664,6 @@
 			}
 		},
 		{
-			"id": "v137",
-			"addedAt": "2026-12-24T20:05:01.585Z",
-			"file": "FourthAndGlory_v137.mp4",
-			"url": "https://github.com/jbeukelman52/fourth-and-glory-shorts/releases/download/shorts-batch-1/FourthAndGlory_v137.mp4",
-			"videoTitle": "FourthAndGlory_v137.mp4",
-			"status": "ready",
-			"durationSec": 26.1,
-			"updatedAt": "2026-12-24T20:05:01.585Z",
-			"script": "What if Slay the Spire was about football?\r\nYou draw a hand, but the cards are football plays.\r\nYou pick your path, build your deck, and there's a boss waiting at the end.\r\nBut it's still football. So it's fourth and eighteen, and I need a miracle.\r\nEverybody goes deep. Sure Hands, for the catch. Speed Boost, to get there.\r\nThis is my game, Fourth & Glory.",
-			"youtube": {
-				"title": "What If Slay the Spire Was About Football? #shorts",
-				"text": "You draw a hand, but the cards are football plays. Pick a path, build your deck, and beat the boss at the end.\n\nWhat card would you want in a football deck? 👇\n\nFourth & Glory is a football deckbuilder I'm building as an indie dev. Subscribe to follow the journey! 🏈\n\n#FourthAndGlory #football #indiegame #cardgame #deckbuilder #gamedev #footballgame #shorts"
-			},
-			"tiktok": {
-				"text": "What If Slay the Spire Was About Football? What card would you want in a football deck? 👇\n\n#FourthAndGlory #football #indiegame #cardgame #deckbuilder #gamedev #nfl"
-			},
-			"instagram": {
-				"text": "You draw a hand, but the cards are football plays. Pick a path, build your deck, and beat the boss at the end.\n\nWhat card would you want in a football deck? 👇\n\nFourth & Glory is a football deckbuilder I'm building as an indie dev. Follow along as I build it! 🛠️\n\n#FourthAndGlory #football #indiegame #cardgame #deckbuilder #gamedev #nfl #indiedev"
-			}
-		},
-		{
 			"id": "v138",
 			"addedAt": "2026-12-24T20:05:11.826Z",
 			"file": "FourthAndGlory_v138.mp4",
@@ -1685,5 +1685,5 @@
 			}
 		}
 	],
-	"updatedAt": "2026-12-24T20:05:11.826Z"
+	"updatedAt": "2026-12-24T20:54:14.530Z"
 }
